@@ -1,10 +1,10 @@
 # Lithium 7 — Условия использования / Terms of use
 
-**Редакция (revision): 2**  
+**Редакция (revision): 3**  
 **Программа / Program:** Lithium 7 («Программа» / “the Program”)  
 **Характер:** безвозмездно, AS IS, закрытый исходный код (proprietary)
 
-Этот файл — **публичная копия** обязательных условий доступа к Программе. Тот же смысл зафиксирован внутри приложения (GUI-пластина и `lithium eula`). При существенном изменении текста автор может поднять номер редакции и запросить повторное согласие.
+Этот файл — публичная копия условий, которые показывает сама Программа (окно согласия и `lithium eula`). При существенном изменении текста номер редакции растёт, и Программа просит согласиться заново.
 
 Начиная использовать Программу (включая выражение согласия в GUI или CLI), вы подтверждаете, что **прочитали, поняли и приняли** эти условия целиком. Если вы не согласны — **не используйте** Программу и закройте её.
 
@@ -14,13 +14,9 @@ By using the Program (including expressing consent in the GUI or CLI), you confi
 
 ## Как принимается согласие / How consent is recorded
 
-| Канал | Действие |
-|-------|----------|
-| **GUI** | Прочитать текст; согласие — **правый клик** по элементу принятия (тихая подсказка в UI). |
-| **CLI** | `lithium eula [ru\|en]`, затем ввести точно: **`ПРИНИМАЮ`** (не `y`, не один Enter). |
-| **Хранение** | `HKCU\Software\Lithium` — `EulaAccepted`, `EulaVersion` |
+В окне Программы согласие даётся правым кликом. В консоли: `lithium eula` (или `lithium eula en`), затем слово `ПРИНИМАЮ` — оно одно и то же для обоих языков. Отметка о согласии хранится в `HKCU\Software\Lithium` (`EulaAccepted`, `EulaVersion`).
 
-Фраза CLI всегда **`ПРИНИМАЮ`**, даже если тело соглашения на английском.
+In the Program window, consent is given with a right-click. At the console: `lithium eula` (or `lithium eula en`), then the word `ПРИНИМАЮ`, which is the same for both languages. The consent mark is stored in `HKCU\Software\Lithium` (`EulaAccepted`, `EulaVersion`).
 
 ---
 
@@ -31,8 +27,6 @@ By using the Program (including expressing consent in the GUI or CLI), you confi
 Программа предоставляется бесплатно, «как есть» (**AS IS**), без каких-либо гарантий — явных, подразумеваемых или предусмотренных законом, в той мере, в какой отказ от гарантий допустим. Автор не обещает пригодности для конкретной цели, бесперебойной работы, совместимости с вашей системой или отсутствия ошибок.
 
 Программа поставляется **одним исполняемым файлом без инсталлятора** и не обязывает автора поддерживать какое-либо конкретное окружение, путь запуска или способ доставки. Отсутствие инсталлятора не означает отсутствия следа в системе: Программа создаёт записи в реестре Windows и локальный журнал (см. §7).
-
-**Заявленная среда первого публичного релиза:** Windows 11 **25H2 Pro** и новее (в перспективе — **26H2**), UI на **Microsoft Edge WebView2**. Иные редакции и версии ОС могут не поддерживаться.
 
 ## 2. Закрытый исходный код
 
@@ -102,9 +96,7 @@ By using the Program (including expressing consent in the GUI or CLI), you confi
 
 Ничто в настоящих условиях не ограничивает права, прямо предоставленные вам императивными нормами закона, включая право на изучение и адаптацию программы для достижения совместимости в объёме, гарантированном законом (в частности, ст. 1280 ГК РФ, ст. 6 Директивы 2009/24/EC).
 
-## 15. Компоненты третьих лиц
-
-Интерфейс Программы работает поверх **Microsoft Edge WebView2 Runtime** — продукта Microsoft, поставляемого на условиях Microsoft. Автор не является его правообладателем и не отвечает за его работу.
+## 15. Данные из открытых источников
 
 Отдельные данные, включённые в поставку (списки доменов, наборы значений конфигурации и подобное), могут происходить из открытых источников с собственными лицензиями. Их перечень и условия приводятся на официальной странице релизов.
 
@@ -117,8 +109,6 @@ By using the Program (including expressing consent in the GUI or CLI), you confi
 The Program is provided free of charge, **“as is” (AS IS)**, without any warranties — express, implied, or statutory — to the extent a disclaimer is permitted. The author does not promise fitness for a particular purpose, uninterrupted operation, compatibility with your system, or freedom from errors.
 
 The Program ships as **a single executable with no installer** and does not obligate the author to support any particular environment, launch path, or delivery method. The absence of an installer does not mean the absence of a trace: the Program creates Windows registry entries and a local journal (see §7).
-
-**Stated environment for the first public release:** Windows 11 **25H2 Pro** or newer (with **26H2** expected), UI on **Microsoft Edge WebView2**. Other editions and OS versions may be unsupported.
 
 ## 2. Closed source
 
@@ -188,12 +178,10 @@ The Russian and English texts are equally valid. In case of divergent interpreta
 
 Nothing in these terms limits rights granted to you by mandatory provisions of law, including the right to study and adapt the program to achieve interoperability to the extent guaranteed by law (in particular Art. 1280 of the Civil Code of the Russian Federation and Art. 6 of Directive 2009/24/EC).
 
-## 15. Third-party components
-
-The Program’s interface runs on top of **Microsoft Edge WebView2 Runtime**, a Microsoft product supplied under Microsoft’s own terms. The author is not its rightsholder and is not responsible for its operation.
+## 15. Open-source data
 
 Certain data bundled with the Program (domain lists, configuration value sets, and similar) may originate from open sources under their own licenses. Their list and terms are published on the official releases page.
 
 ---
 
-*Lithium 7 · EULA revision 1 · free · proprietary · AS IS*
+*Lithium 7 · EULA revision 3 · free · proprietary · AS IS*
